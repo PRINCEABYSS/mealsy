@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF7010;
+  --color-primary-hover: #E05A00;
+  --color-gray-light: #F0F0F0;
+  --color-gray-dark: #A5A5A5;
+  --color-text-primary: #191919;
+  --color-text-secondary: #707070;
+  --color-border: #E8E8E8;
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  
+  --shadow-card: 0px 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-gray-light);
+    color: var(--color-text-primary);
+    margin: 0;
+  }
+}
+
+@layer components {
+  .checkbox-custom {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #d1d5db;
+    border-radius: 0.375rem;
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .checkbox-custom:checked {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z'/%3E%3C/svg%3E");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 14px;
+  }
+  
+  .checkbox-custom:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 112, 16, 0.2);
+  }
+  
+  .time-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    border: 2px solid var(--color-border);
+    border-radius: 0.75rem;
+    transition: all 0.2s;
+    cursor: pointer;
+  }
+  
+  .time-btn:hover {
+    border-color: var(--color-primary);
+    background-color: rgba(255, 112, 16, 0.05);
+  }
+  
+  .time-btn.active {
+    border-color: var(--color-primary);
+    background-color: rgba(255, 112, 16, 0.05);
+  }
+  
+  .ingredient-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--color-border);
+    border-radius: 0.5rem;
+  }
+  
+  .ingredient-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 2px rgba(255, 112, 16, 0.2);
+  }
+  
+  .primary-btn {
+    padding: 0.75rem 2rem;
+    background-color: var(--color-primary);
+    color: white;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s;
+  }
+  
+  .primary-btn:hover {
+    background-color: var(--color-primary-hover);
+  }
+  
+  .secondary-btn {
+    padding: 0.75rem 2rem;
+    border: 2px solid var(--color-border);
+    color: var(--color-text-primary);
+    border-radius: 0.5rem;
+    transition: all 0.2s;
+  }
+  
+  .secondary-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+}
