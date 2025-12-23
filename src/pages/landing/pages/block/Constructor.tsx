@@ -1,10 +1,10 @@
 import React, { useState } from 'react'
-import milk from '../../assets/Frame 544.png'
-import egg from '../../assets/Frame 545.png'
-import onion from '../../assets/Frame 546.png'
-import fish from '../../assets/Frame 547.png'
-import alcogol from '../../assets/Frame 549.png'
-import meat from '../../assets/Frame 551.png'
+import milk from '../../../../assets/img2/Frame 544.png'
+import egg from '../../../../assets/img2/Frame 545.png'
+import onion from '../../../../assets/img2/Frame 546.png'
+import fish from '../../../../assets/img2/Frame 547.png'
+import alcogol from '../../../../assets/img2/Frame 549.png'
+import meat from '../../../../assets/img2/Frame 551.png'
 
 const excludedItemsData = [
   { name: 'МОЛОКО', icon: milk },

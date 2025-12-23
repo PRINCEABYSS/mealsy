@@ -1,17 +1,17 @@
 import React from 'react'
-import rus from '../../img/Mask group (7).png'
-import asia from '../../img/Rectangle 13.png'
-import brit from '../../img/Rectangle 14.png'
-import china from '../../img/Mask group (8).png'
-import france from '../../img/Mask group (9).png'
-import germany from '../../img/Mask group (10).png'
-import greece from '../../img/Mask group (11).png'
-import india from '../../img/Mask group (12).png'
-import italia from '../../img/Mask group (13).png'
-import spanish from '../../img/Mask group (14).png'
-import japan from '../../img/Mask group (15).png'
-import mexican from '../../img/Mask group (16).png'
-import turkey from '../../img/Mask group (17).png'
+import rus from '../../assets/img/Mask group (7).png'
+import asia from '../../assets/img/Rectangle 13.png'
+import brit from '../../assets/img/Rectangle 14.png'
+import china from '../../assets/img/Mask group (8).png'
+import france from '../../assets/img/Mask group (9).png'
+import germany from '../../assets/img/Mask group (10).png'
+import greece from '../../assets/img/Mask group (11).png'
+import india from '../../assets/img/Mask group (12).png'
+import italia from '../../assets/img/Mask group (13).png'
+import spanish from '../../assets/img/Mask group (14).png'
+import japan from '../../assets/img/Mask group (15).png'
+import mexican from '../../assets/img/Mask group (16).png'
+import turkey from '../../assets/img/Mask group (17).png'
 
 function RecipesCatalog() {
   return (
@@ -163,9 +163,18 @@ function RecipesCatalog() {
                 <label className="text-sm block mb-1">Сортировать по:</label>
                 <select className="w-full border rounded p-2 text-sm">
                   <option>Кухне</option>
-                  <option>Сложности</option>
-                  <option>Рейтингу</option>
-                  <option>Времени приготовления</option>
+                  <option>Азиатская кухня</option>
+                  <option>Британская кухня</option>
+                  <option>Китайская кухня</option>
+                  <option>Французская кухня</option>
+                  <option>Немецкая кухня</option>
+                  <option>Греческая кухня</option>
+                  <option>Индийская кухня</option>
+                  <option>Итальянская кухня</option>
+                  <option>Испанская кухня</option>
+                  <option>Японская кухня</option>
+                  <option>Мексиканская кухня</option>
+                  <option>Турецкая кухня</option>
                 </select>
               </div>
               <div>
