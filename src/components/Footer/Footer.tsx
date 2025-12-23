@@ -1,7 +1,7 @@
 import React from 'react'
-import logo from '../../assets/Group (4).png'
-import telegram from '../../assets/telegram.png'
-import whatsapp from '../../assets/Frame 654.png'
+import logo from '../../assets/img2/Group (4).png'
+import telegram from '../../assets/img2/telegram.png'
+import whatsapp from '../../assets/img2/Frame 654.png'
 
 function Footer() {
   return (

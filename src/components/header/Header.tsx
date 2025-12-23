@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { Search, User, ShoppingCart, Menu, X } from 'lucide-react'
-import logo from '../../assets/Group (4).png'
+import logo from '../../assets/img2/Group (4).png'
 
 const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)

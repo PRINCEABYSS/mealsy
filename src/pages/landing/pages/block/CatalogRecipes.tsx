@@ -1,26 +1,27 @@
 import React, { useState } from 'react'
 
-import applekr from '../../assets/Mask group.png'
-import yagodnym from '../../assets/Mask group (1).png'
-import kokosovym from '../../assets/Mask group (2).png'
-import tykvenno from '../../assets/Mask group (3).png'
-import pechenie from '../../assets/Mask group (4).png'
-import solennoe from '../../assets/image 12.png'
-import malynovoe from '../../assets/Mask group (5).png'
-import lymonyi from '../../assets/Mask group (6).png'
+import applekr from "../../../../assets/img2/Mask group.png";
+import yagodnym from '../../../../assets/img2/Mask group (1).png'
+import kokosovym from '../../../../assets/img2/Mask group (2).png'
+import tykvenno from '../../../../assets/img2/Mask group (3).png'
+import pechenie from '../../../../assets/img2/Mask group (4).png'
+import solennoe from '../../../../assets/img2/image 12.png'
+import malynovoe from '../../../../assets/img2/Mask group (5).png'
+import lymonyi from '../../../../assets/img2/Mask group (6).png'
 
-import mynyty from '../../assets/40 мин.png'
-import favorit from '../../assets/Component 5.png'
-import saves from '../../assets/Component 3.png'
+import mynyty from '../../../../assets/img2/40 мин.png'
+import favorit from '../../../../assets/img2/Component 5.png'
+import saves from '../../../../assets/img2/Component 3.png'
 
-import img1 from '../../assets/Гулаб Джамун.jpg'
-import img2 from '../../assets/каштановые кинтоны.jpg'
-import img3 from '../../assets/Пахлава.jpg'
-import img4 from '../../assets/Пудинг(Замок).jpg'
-import img5 from '../../assets/Сопапийяс.jpg'
-import img6 from '../../assets/Тирамису.jpg'
-import img7 from '../../assets/фруктовый салат.jpg'
-import img8 from '../../assets/Чуррос.jpg'
+import img1 from '../../../../assets/img2/Гулаб Джамун.jpg'
+import img2 from '../../../../assets/img2/каштановые кинтоны.jpg'
+import img3 from '../../../../assets/img2/Пахлава.jpg'
+import img4 from '../../../../assets/img2/Пудинг(Замок).jpg'
+import img5 from '../../../../assets/img2/Сопапийяс.jpg'
+import img6 from '../../../../assets/img2/Тирамису.jpg'
+import img7 from '../../../../assets/img2/фруктовый салат.jpg'
+import img8 from '../../../../assets/img2/Чуррос.jpg'
+
 
 const baseRecipes = [
 	{ img: applekr, title: 'Яблочная крошка в стакане' },
@@ -44,7 +45,7 @@ const extraRecipes = [
 	{ img: img8, title: 'палочки или петли из сладкого заварного теста,' },
 ]
 
-function Block4() {
+function Block5() {
 	const [showAll, setShowAll] = useState(false)
 
 	const visibleRecipes = showAll
@@ -54,7 +55,7 @@ function Block4() {
 	return (
 		<section className="max-w-[1200px] mx-auto px-5 py-16">
 			<h2 className="text-3xl font-bold mb-10">
-				Популярные рецепты
+				Каталог рецептов 
 			</h2>
 
 			<div className="grid grid-cols-4 gap-8">
@@ -136,4 +137,4 @@ function Block4() {
 	)
 }
 
-export default Block4
+export default Block5

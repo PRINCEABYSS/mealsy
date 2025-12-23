@@ -1,5 +1,5 @@
 import React from 'react'
-import pasta from '../../assets/pngegg 1.png' 
+import pasta from '../../../../assets/img2/pngegg 1.png' 
 
 function Block6() {
   return (
